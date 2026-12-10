@@ -137,6 +137,7 @@
   .project-card:first-child { animation-delay: 0.1s; }
   .project-card:nth-child(2) { animation-delay: 0.25s; }
   .project-card:nth-child(3) { animation-delay: 0.4s; }
+  .project-card:nth-child(4) { animation-delay: 0.55s; }
   .project-card.reverse { direction: rtl; }
   .project-card.reverse > * { direction: ltr; }
   .project-tags {
@@ -394,6 +395,20 @@
     border-radius: 100px; padding: 5px 12px; font-size: 0.72rem;
     color: #fb923c; font-family: 'DM Sans', sans-serif;
   }
+  .tablet-frame {
+    background: #1c1c1b; border-radius: 22px; padding: 12px;
+    box-shadow: 0 24px 64px rgba(44,44,42,0.12);
+  }
+  .tablet-frame img { display: block; width: 100%; height: auto; border-radius: 12px; }
+  .gesture-list {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+    margin-top: 1rem; list-style: none;
+  }
+  .gesture-list li {
+    background: var(--warm-white); border: 1px solid var(--light-gray); border-radius: 12px;
+    padding: 0.7rem 0.85rem; font-size: 0.75rem; line-height: 1.4; color: var(--mid-gray);
+  }
+  .gesture-list strong { display: block; font-size: 0.8rem; font-weight: 500; color: var(--charcoal); }
   .mobile-badge {
     position: absolute; top: -12px; right: -12px; background: var(--blue); color: white;
     font-size: 0.68rem; font-weight: 500; padding: 5px 12px; border-radius: 100px;
@@ -446,6 +461,7 @@
   @media (max-width: 520px) {
     .roof-body { grid-template-columns: 1fr; }
     .roof-plan svg { max-width: 180px; }
+    .gesture-list { grid-template-columns: 1fr; }
   }
 </style>
 </head>
@@ -463,12 +479,56 @@
   <div class="page-header-bg">Work</div>
   <p class="page-label">Selected work</p>
   <h1>Products built around<br><em>real use cases</em></h1>
-  <p>Three live products that show how we turn specific problems into clear, usable software people can understand and return to.</p>
+  <p>Four live products that show how we turn specific problems into clear, usable software people can understand and return to.</p>
 </div>
 <section class="portfolio">
   <div class="project-card">
     <div class="project-info">
       <p class="project-num">01</p>
+      <div class="project-tags">
+        <span class="tag">iPad App</span>
+        <span class="tag">Apple Pencil</span>
+        <span class="tag">Note Taking</span>
+        <span class="tag mobile-soon">Free on the App Store</span>
+      </div>
+      <h2>Niro Notes</h2>
+      <p>A light handwriting notebook for iPad that stays out of your way. Almost everything happens with a gesture instead of a menu: hold the Pencil still to erase, pause at the end of a stroke to straighten it, or double-tap the Pencil for a timed eraser that hands you back the pen when the countdown ends. Write on squared paper or straight onto imported lecture slides, then export it all as a PDF.</p>
+      <div class="project-meta">
+        <div class="meta-row">
+          <span class="meta-label">Problem solved</span>
+          <span class="meta-value">Taking notes without stopping for menus</span>
+        </div>
+        <div class="meta-row">
+          <span class="meta-label">Audience</span>
+          <span class="meta-value">Students and anyone who writes by hand</span>
+        </div>
+        <div class="meta-row">
+          <span class="meta-label">Platforms</span>
+          <span class="meta-value">iPad with Apple Pencil</span>
+        </div>
+      </div>
+      <div class="project-actions">
+        <a href="https://apps.apple.com/app/id6838929767" target="_blank" rel="noopener" class="btn-visit">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M14.5 2.5c0 1.5-1 3-2.5 3.2C11.8 4.2 13 2.5 14.5 2.5z"/><path d="M18.5 8.8c-0.8-1-2-1.6-3.2-1.6-1.2 0-1.9 0.6-2.8 0.6-0.9 0-1.8-0.6-3-0.6-2.2 0-4.5 1.8-4.5 5.4 0 2.1 0.8 4.4 1.9 5.9 0.9 1.2 1.7 2.2 2.9 2.2 1.1 0 1.6-0.7 3-0.7 1.4 0 1.8 0.7 3 0.7 1.2 0 2.1-1.1 2.9-2.3 0.6-0.9 1-1.9 1.2-2.4-2.8-1.1-3.3-5.1-0.4-6.6-0.8-0.7-1.5-1.1-3-0.6z"/></svg>
+          App Store
+        </a>
+      </div>
+    </div>
+    <div class="project-visual">
+      <div class="mobile-badge">Live now</div>
+      <div class="tablet-frame">
+        <img src="images/niro-notes.webp" width="1280" height="960" alt="Niro Notes on an iPad: handwritten physics notes on squared paper, with a single slim toolbar at the top">
+      </div>
+      <ul class="gesture-list">
+        <li><strong>Hold the Pencil</strong>Rub to erase, lift to write again</li>
+        <li><strong>Pause on a stroke</strong>Your line snaps straight</li>
+        <li><strong>Double-tap the Pencil</strong>Starts a countdown eraser</li>
+      </ul>
+    </div>
+  </div>
+  <div class="project-card reverse">
+    <div class="project-info">
+      <p class="project-num">02</p>
       <div class="project-tags">
         <span class="tag">Web App</span>
         <span class="tag">Weather & Forecast</span>
@@ -536,9 +596,9 @@
       </div>
     </div>
   </div>
-  <div class="project-card reverse">
+  <div class="project-card">
     <div class="project-info">
-      <p class="project-num">02</p>
+      <p class="project-num">03</p>
       <div class="project-tags">
         <span class="tag">Web App</span>
         <span class="tag">EdTech</span>
@@ -605,9 +665,9 @@
       </div>
     </div>
   </div>
-  <div class="project-card">
+  <div class="project-card reverse">
     <div class="project-info">
-      <p class="project-num">03</p>
+      <p class="project-num">04</p>
       <div class="project-tags">
         <span class="tag">Web App</span>
         <span class="tag">iPhone App</span>
